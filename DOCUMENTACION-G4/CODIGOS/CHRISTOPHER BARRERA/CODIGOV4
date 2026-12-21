@@ -25,7 +25,6 @@ typedef struct {
     char proveedor[30];
     float monto;
 } Gasto;
-/
 void mostrarBienvenida(void);
 void crearCarpeta(void);
 void limpiarBuffer(void);
